@@ -1,14 +1,15 @@
-# services/ami.js
-`'use strict'
+## # services/ami.js
+```'use strict'
 
 const libami       = require('asterisk-manager-tls');
 const ami = libami();
 
-module.exports = ami;`
+module.exports = ami;
+```
 
 
-#repositories/ami.js
-`'use strict'
+## #repositories/ami.js
+```'use strict'
 
 let ee        = require('../services').EventEmitter;
 let ami       = require('../services').ami;
